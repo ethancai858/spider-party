@@ -10,7 +10,7 @@ import {
 } from './store.js';
 import { wavelengthPairs } from './extra-data.js';
 
-const REPO_URL = 'https://github.com/vitgruib/spider-party';
+const REPO_URL = 'https://github.com/ethancai858/spider-party';
 const BUG_EMAIL = 'ethanc8858@gmail.com';
 const APP_VERSION = '0.2';
 

@@ -2,7 +2,7 @@
 
 Free party games that run in any browser, on phones and laptops. No install, no signup.
 
-**Play:** https://vitgruib.github.io/spider-party/
+**Play:** https://ethancai858.github.io/spider-party/
 
 ## 🎯 Why Spider-Party
 Spider-Party is an attempt to make party games **genuinely accessible and free for everyone**.
